@@ -9,3 +9,5 @@ venv/
 .env
 .pytest_cache/
 .coverage
+.vscode/
+pyrightconfig.json
